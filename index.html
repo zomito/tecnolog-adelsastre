@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnología del Sastre | Parches</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #000; }
+        h1, h2, h3, .oswald { font-family: 'Oswald', sans-serif; }
+        .bg-olive-dark { background-color: #1a1c18; }
+        .bg-olive-card { background-color: #242621; }
+        .text-accent { color: #a4b494; }
+        .product-img { width: 100%; height: 100%; object-fit: contain; padding: 1rem; }
+    </style>
+</head>
+<body class="text-white scroll-smooth">
+
+    <nav class="bg-black/95 sticky top-0 z-50 border-b border-white/10 px-4 py-3">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="oswald text-xl leading-none tracking-tighter uppercase font-bold text-white">TECNOLOGÍA</span>
+                <span class="oswald text-xl leading-none text-accent tracking-tighter uppercase font-bold">DEL SASTRE</span>
+            </div>
+            <a href="https://wa.me/528134175067" class="bg-[#8b947e] text-black px-4 py-2 rounded text-sm font-bold">
+                813 417 5067
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative h-[60vh] flex items-center justify-center overflow-hidden border-b-4 border-[#8b947e]">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10"></div>
+        <img src="https://i.ibb.co/gZh12HBw/fondo.jpg" class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Banner">
+        
+        <div class="relative z-20 container mx-auto px-6 text-center">
+            <p class="text-accent oswald uppercase tracking-widest text-[10px] mb-2">Pequeños detalles, gran identidad</p>
+            <h2 class="text-5xl font-bold leading-none mb-6 uppercase">PARCHES<br><span class="text-accent">QUE HABLAN<br>POR TI</span></h2>
+            <a href="#productos" class="inline-block border border-white text-white px-8 py-3 rounded uppercase text-sm font-bold tracking-widest">Ver Catálogo</a>
+        </div>
+    </header>
+
+    <section id="productos" class="py-12 bg-black px-6">
+        <div class="container mx-auto max-w-md space-y-10">
+            
+            <div class="bg-olive-card rounded-2xl overflow-hidden border border-white/5 shadow-2xl">
+                <div class="h-64 bg-[#121410] flex items-center justify-center border-b border-white/5">
+                    <img src="https://i.ibb.co/FF7JfbR/portanombre.jpg" alt="Porta Nombres" class="product-img">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h4 class="oswald text-2xl uppercase tracking-tight">PORTA NOMBRES</h4>
+                        <span class="bg-accent text-black px-3 py-1 text-sm font-bold rounded">$25</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed font-light">Identificación táctica personalizada. Bordado de alta precisión para uniformes.</p>
+                    <a href="https://wa.me/528134175067?text=Hola, quiero pedir Porta Nombres" class="block bg-accent/20 border border-accent text-accent text-center py-4 rounded-xl font-bold uppercase text-xs tracking-widest hover:bg-accent hover:text-black transition-all">Pedir por WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="bg-olive-card rounded-2xl overflow-hidden border border-white/5 shadow-2xl">
+                <div class="h-64 bg-[#121410] flex items-center justify-center border-b border-white/5">
+                    <img src="https://i.ibb.co/Gvsf7MBw/personalizado.jpg" alt="Personalizados" class="product-img">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h4 class="oswald text-2xl uppercase tracking-tight text-white">PERSONALIZADOS</h4>
+                        <span class="border border-white text-white px-2 py-1 text-[10px] font-bold rounded uppercase tracking-tighter">Cotizable</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed font-light">Cualquier diseño, logo o escudo. Nos adaptamos a tus medidas y colores.</p>
+                    <a href="https://wa.me/528134175067?text=Hola, quiero cotizar un parche personalizado" class="block bg-white text-black text-center py-4 rounded-xl font-bold uppercase text-xs tracking-widest hover:bg-gray-100 transition-all">Cotizar diseño</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-olive-dark py-12 px-8 border-t border-white/10 text-center">
+        <p class="text-accent font-bold mb-4 uppercase text-xs tracking-[0.2em]">Envíos a todo México</p>
+        <p class="text-gray-600 text-[10px] uppercase tracking-[0.4em]">&copy; 2026 TECNOLOGÍA DEL SASTRE</p>
+    </footer>
+
+</body>
+</html>
